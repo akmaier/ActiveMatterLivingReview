@@ -1,4 +1,10 @@
 # Append-only; newest first. Rendered by _pages/changelog.md.
+- date: '2026-12-11'
+  title: Monthly living update
+  summary: 'Searches re-run for 2026-09-27 to 2026-12-11: 1971 records retrieved, 1505 already in the
+    review, 334 new. 305 excluded at title/abstract, 18 awaiting full text, 8 included. The review now
+    includes 497 studies.'
+  added: 8 included studies
 - date: "2026-10-17"
   title: "Validation, adjudication, record fixes and a reconfigurable taxonomy"
   summary: >-

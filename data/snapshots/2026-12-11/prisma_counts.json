@@ -1,0 +1,55 @@
+{
+  "snapshot_date": "2026-12-11",
+  "identified_db": 17005,
+  "identified_registers": 0,
+  "identified_by_source": {
+    "ads": 5238,
+    "arxiv": 740,
+    "crossref": 574,
+    "europepmc_biorxiv": 44,
+    "hal": 155,
+    "ieee": 901,
+    "openalex": 8326,
+    "pubmed": 1027
+  },
+  "duplicates_removed": 7972,
+  "awaiting_screening": 1,
+  "screened": 9032,
+  "excluded_screening": 7728,
+  "sought": 1304,
+  "not_retrieved": 300,
+  "assessed_on_abstract_only": 179,
+  "abstract_only_included": 30,
+  "assessed": 986,
+  "excluded_eligibility": 664,
+  "excluded_full_text": 515,
+  "excluded_abstract_only": 149,
+  "included_full_text": 467,
+  "awaiting_decision": 4,
+  "awaiting_retrieval": 18,
+  "excluded_eligibility_reasons": {
+    "E1": 32,
+    "E2": 263,
+    "E3": 224,
+    "E4": 2,
+    "E5": 127,
+    "E6": 16
+  },
+  "excluded_full_text_reasons": {
+    "E1": 26,
+    "E2": 246,
+    "E3": 165,
+    "E4": 2,
+    "E5": 65,
+    "E6": 11
+  },
+  "excluded_abstract_only_reasons": {
+    "E1": 6,
+    "E2": 17,
+    "E3": 59,
+    "E5": 62,
+    "E6": 5
+  },
+  "included_studies": 497,
+  "included_reports": 497
+}

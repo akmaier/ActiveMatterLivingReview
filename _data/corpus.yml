@@ -5870,3 +5870,100 @@
   phenomena: synchronization, transport or locomotion
   abstract_only: false
   doi: 10.1002/adma.202000366
+- id: arxiv:2612.06164
+  year: 2026
+  title: Morphological control in a robophysical analog of aneuronal animals
+  authors: Alexander Leffell; Manu Prakash
+  venue: arXiv
+  platform: null
+  platform_name: null
+  agents: null
+  phenomena: ''
+  abstract_only: false
+  doi: 10.48550/arxiv.2612.06164
+- id: arxiv:2611.05244
+  year: 2026
+  title: Reality and Perceptual Gaps in Expressive Swarm Robotics
+  authors: Ali Imran; Abdalwhab Bakheet Mohammed Abdalwhab; Rafael Gomes Braga; Hélène
+    Duval; Audrey Rochette; Vivek Shankar Varadharajan; Yann Bouteiller; Jean Mazerolle;
+    Giovanni Beltrame; David St-Onge
+  venue: arXiv
+  platform: other
+  platform_name: Sushis, CrazyCognies, Doodies
+  agents: 12
+  phenomena: chirality or rotation, clustering or mips, flocking polar order, self
+    assembly or shape formation, swarming or vortex
+  abstract_only: false
+  doi: 10.48550/arxiv.2611.05244
+- id: arxiv:2610.14560
+  year: 2026
+  title: Optoelectronically Enabled Simultaneous and Decoupled Navigation and Selective
+    Pairing of Electrically Driven Janus Particles for Multi-Agent Microrobotics
+  authors: Srikanta Debata; Ido Rachbuch; Gilad Yossifon
+  venue: arXiv
+  platform: robotic micro nano agents
+  platform_name: Janus particles
+  agents: null
+  phenomena: transport or locomotion, self assembly or shape formation
+  abstract_only: false
+  doi: 10.48550/arxiv.2610.14560
+- id: doi:10.1126/sciadv.aei2845
+  year: 2026
+  title: Multimodal robotic matter enabled by unified magnetic control primitives
+  authors: Konstantinos Manos; Yifan Rao; Tuo Zhao; Minjie Chen; Gláucio H. Paulino
+  venue: Science Advances
+  platform: modular or self reconfigurable robots
+  platform_name: Kresling origami robot
+  agents: 27
+  phenomena: transport or locomotion, self assembly or shape formation, chirality
+    or rotation
+  abstract_only: false
+  doi: 10.1126/sciadv.aei2845
+- id: doi:10.1109/tiv.2026.3755369
+  year: 2026
+  title: Distributed Nash Equilibrium Seeking Algorithm in Aggregative Games for Heterogeneous
+    Multi-Robot Systems
+  authors: Yi Dong; Zhongguo Li; Sarvapali D. Ramchurn; Zhengtao Ding; Hairong Dong;
+    Xiaowei Huang
+  venue: IEEE Transactions on Intelligent Vehicles
+  platform: wheeled or legged swarm robots
+  platform_name: Turtlebot waffle pi
+  agents: 4
+  phenomena: self assembly or shape formation
+  abstract_only: false
+  doi: 10.1109/tiv.2026.3755369
+- id: arxiv:2612.05263
+  year: 2026
+  title: Learning-induced collective response of individually non-responsive agents
+  authors: Azadeh Malekhan; Gerhard Jung; Keivan Amini; Nicolas Bredèche; Éric Bertin;
+    Olivier Dauchot
+  venue: arXiv
+  platform: wheeled or legged swarm robots
+  platform_name: run-and-tumble robots
+  agents: 64
+  phenomena: boundary accumulation, clustering or mips
+  abstract_only: false
+  doi: 10.48550/arxiv.2612.05263
+- id: arxiv:2611.04824
+  year: 2026
+  title: Assignment-Free Swarm Navigation via Adaptive Target-Field Planning and Mean-Shift
+    Exploration
+  authors: Jiaxuan Li; Junhui Zhang; Bo Zhu
+  venue: arXiv
+  platform: wheeled or legged swarm robots
+  platform_name: null
+  agents: 3
+  phenomena: self assembly or shape formation, transport or locomotion
+  abstract_only: false
+  doi: 10.48550/arxiv.2611.04824
+- id: doi:10.3390/s26196269
+  year: 2026
+  title: Synergetic Control Framework for Autonomous UAV Swarm Coordination
+  authors: Chepizhenko, Valerii; Pavlova, Svitlana; Li, Fuzhong
+  venue: Sensors
+  platform: other
+  platform_name: quadrotor
+  agents: null
+  phenomena: self assembly or shape formation
+  abstract_only: false
+  doi: 10.3390/s26196269
